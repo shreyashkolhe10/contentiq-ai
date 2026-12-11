@@ -1,0 +1,8 @@
+# Alternative to the manual commands in the README:
+#   conda env create -f environment.yml
+name: contentiq
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

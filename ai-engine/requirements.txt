@@ -1,0 +1,23 @@
+# HTTP server (internal API called by the Node backend)
+fastapi
+uvicorn
+
+# Core LangChain + Ollama
+langchain
+langchain-community>=0.4
+langchain-ollama
+
+# Vector store (used from Phase 6). Embeddings come from Ollama via langchain-ollama (listed above).
+langchain-chroma
+chromadb
+filelock                # cross-process lock around ChromaDB writes
+
+# Content loaders (used from Phase 5)
+youtube-transcript-api>=1.0
+# >=0.27.39 blocks private-network URLs and checks every redirect (SSRF protection used by the website loader)
+unstructured>=0.27.39
+pypdf
+
+# Utilities
+validators
+python-dotenv
